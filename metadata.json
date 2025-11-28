@@ -1,0 +1,5 @@
+{
+  "name": "KathaStream AI",
+  "description": "Professional AI Audiobook Generator using Gemini 2.5 TTS. Upload scripts or PDFs and convert them into lifelike speech with curated voices.",
+  "requestFramePermissions": []
+}
